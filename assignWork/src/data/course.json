@@ -1,0 +1,214 @@
+{
+  "B.Tech": {
+    "1": [
+      "CSE101 - Programming for Problem Solving",
+      "CSE191 - Programming for Problem Solving Lab",
+      "MA101 - Engineering Mathematics I",
+      "PH101 - Engineering Physics",
+      "PH191 - Engineering Physics Lab",
+      "EE101 - Basic Electrical Engineering",
+      "EE191 - Basic Electrical Engineering Lab",
+      "ME191 - Workshop/Manufacturing Practices"
+    ],
+    "2": [
+      "CSE201 - Data Structures & Algorithms",
+      "CSE291 - Data Structures Lab",
+      "MA201 - Engineering Mathematics II",
+      "CH101 - Engineering Chemistry",
+      "CH191 - Engineering Chemistry Lab",
+      "CSE202 - Digital Logic & Architecture",
+      "CSE292 - Digital Logic Lab",
+      "ENG201 - English Communication & Soft Skills"
+    ],
+    "3": [
+      "CSE301 - Computer Organization & Architecture",
+      "CSE391 - Computer Organization Lab",
+      "CSE302 - Object Oriented Programming (Java)",
+      "CSE392 - OOP Lab",
+      "CSE303 - Discrete Mathematics",
+      "HS301 - Economics for Engineers",
+      "CSE304 - Digital Electronics",
+      "CSE394 - Digital Electronics Lab"
+    ],
+    "4": [
+      "CSE401 - Operating Systems",
+      "CSE491 - Operating Systems Lab",
+      "CSE402 - Design & Analysis of Algorithms",
+      "CSE492 - Algorithms Lab",
+      "CSE403 - Formal Language & Automata Theory",
+      "MA401 - Probability & Statistics",
+      "HS401 - Management Principles"
+    ],
+    "5": [
+      "CSE501 - Database Management Systems",
+      "CSE591 - DBMS Lab",
+      "CSE502 - Software Engineering",
+      "CSE592 - Software Engineering Lab",
+      "CSE503 - Artificial Intelligence",
+      "CSE593 - AI Lab",
+      "CSE504 - Microprocessors & Microcontrollers"
+    ],
+    "6": [
+      "CSE601 - Computer Networks",
+      "CSE691 - Computer Networks Lab",
+      "CSE602 - Compiler Design",
+      "CSE692 - Compiler Design Lab",
+      "CSE603 - Web Technology",
+      "CSE693 - Web Technology Lab",
+      "CSE604 - Introduction to Data Science"
+    ],
+    "7": [
+      "CSE701 - Machine Learning",
+      "CSE791 - Machine Learning Lab",
+      "CSE702 - Cloud Computing",
+      "CSE792 - Cloud Computing Lab",
+      "CSE703 - Cyber Security",
+      "CSE781 - Project Phase I",
+      "CSE782 - Industrial Training / Internship"
+    ],
+    "8": [
+      "CSE801 - Internet of Things (IoT)",
+      "CSE802 - Big Data Analytics",
+      "CSE803 - Blockchain Technology",
+      "CSE881 - Project Phase II (Major Project)",
+      "CSE882 - Grand Viva"
+    ]
+  },
+  "BCA": {
+    "1": [
+      "BCA101 - Programming in C",
+      "BCA191 - C Programming Lab",
+      "BCA102 - Computer Fundamentals & IT",
+      "BCA192 - PC Software Lab",
+      "BMA101 - Mathematics I"
+    ],
+    "2": [
+      "BCA201 - Data Structures with C",
+      "BCA291 - Data Structures Lab",
+      "BCA202 - Computer Architecture & Organization",
+      "BMA201 - Mathematics II",
+      "BEN201 - English Communication"
+    ],
+    "3": [
+      "BCA301 - Object Oriented Programming with C++",
+      "BCA391 - C++ Lab",
+      "BCA302 - Operating Systems",
+      "BCA392 - OS Lab (Unix/Linux)",
+      "BCA303 - Database Management System",
+      "BCA393 - DBMS Lab"
+    ],
+    "4": [
+      "BCA401 - Core Java Programming",
+      "BCA491 - Java Lab",
+      "BCA402 - Computer Networks",
+      "BCA403 - Software Engineering",
+      "BCA404 - Numerical Methods"
+    ],
+    "5": [
+      "BCA501 - Python Programming",
+      "BCA591 - Python Lab",
+      "BCA502 - Web Technologies (HTML/CSS/JS)",
+      "BCA592 - Web Tech Lab",
+      "BCA503 - Computer Graphics",
+      "BCA581 - Minor Project"
+    ],
+    "6": [
+      "BCA601 - Information Security",
+      "BCA602 - Cloud Computing",
+      "BCA603 - Mobile Application Development",
+      "BCA681 - Major Project",
+      "BCA682 - Grand Viva"
+    ]
+  },
+  "MCA": {
+    "1": [
+      "MCA101 - Advanced Data Structures",
+      "MCA191 - Advanced Data Structures Lab",
+      "MCA102 - Advanced DBMS",
+      "MCA192 - DBMS Lab",
+      "MCA103 - Discrete Mathematical Structures",
+      "MCA104 - Computer Architecture"
+    ],
+    "2": [
+      "MCA201 - Advanced Java & J2EE",
+      "MCA291 - Advanced Java Lab",
+      "MCA202 - Artificial Intelligence & ML",
+      "MCA292 - AI & ML Lab (Python)",
+      "MCA203 - Advanced Operating Systems",
+      "MCA204 - Design & Analysis of Algorithms"
+    ],
+    "3": [
+      "MCA301 - Full Stack Development",
+      "MCA391 - Full Stack Lab",
+      "MCA302 - Big Data Analytics",
+      "MCA303 - Cloud Computing",
+      "MCA381 - Minor Project & Seminar"
+    ],
+    "4": [
+      "MCA401 - Research Methodology",
+      "MCA402 - Internet of Things",
+      "MCA481 - Major Dissertation / Internship"
+    ]
+  },
+  "M.Tech": {
+    "1": [
+      "CSE511 - Advanced Algorithms",
+      "CSE519 - Advanced Algorithms Lab",
+      "CSE512 - Soft Computing",
+      "CSE513 - Advanced Computer Architecture",
+      "CSE514 - Mathematical Foundations of CS"
+    ],
+    "2": [
+      "CSE521 - Advanced Database Systems",
+      "CSE529 - Advanced DBMS Lab",
+      "CSE522 - Distributed Systems",
+      "CSE523 - Cryptography & Network Security",
+      "CSE524 - Data Science"
+    ],
+    "3": [
+      "CSE531 - Deep Learning",
+      "CSE532 - Optimization Techniques",
+      "CSE581 - Pre-Dissertation Seminar"
+    ],
+    "4": [
+      "CSE582 - Final Dissertation / Thesis"
+    ]
+  },
+  "B.Sc (CS)": {
+    "1": [
+      "BSC101 - Problem Solving using Computers",
+      "BSC191 - Problem Solving Lab",
+      "BSC102 - Digital Electronics",
+      "BSC192 - Digital Electronics Lab"
+    ],
+    "2": [
+      "BSC201 - Data Structures",
+      "BSC291 - Data Structures Lab",
+      "BSC202 - Computer Organization",
+      "BSC203 - Mathematics for Computer Science"
+    ],
+    "3": [
+      "BSC301 - Programming in Python",
+      "BSC391 - Python Lab",
+      "BSC302 - Operating Systems",
+      "BSC392 - OS Lab"
+    ],
+    "4": [
+      "BSC401 - Database Management Systems",
+      "BSC491 - DBMS Lab",
+      "BSC402 - Computer Networks",
+      "BSC492 - Networking Lab"
+    ],
+    "5": [
+      "BSC501 - Web Designing",
+      "BSC591 - Web Designing Lab",
+      "BSC502 - Software Engineering",
+      "BSC503 - PHP & MySQL"
+    ],
+    "6": [
+      "BSC601 - Java Programming",
+      "BSC691 - Java Lab",
+      "BSC681 - Final Project Work"
+    ]
+  }
+}
